@@ -1,0 +1,3 @@
+# Add with `crontab -e`. Change the two paths first.
+30 3 * * *  MEMKIT_DIR=/path/to/shared-memory python3 /path/to/memkit.py nightly --live >> /path/to/shared-memory/.memkit-nightly.log 2>&1
+0 9 * * 5   MEMKIT_DIR=/path/to/shared-memory python3 /path/to/memkit.py weekly

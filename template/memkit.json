@@ -1,0 +1,7 @@
+{
+  "todo_files": ["TODO.md"],
+  "relay_max_bytes": 34000,
+  "relay_target_bytes": 30000,
+  "memory_days": 30,
+  "checks": []
+}
